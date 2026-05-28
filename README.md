@@ -1,2 +1,2 @@
-# .github
-README file for Logos Studio GitHub Organization
+# Logos Studio
+[Logos Studio](https://www.logosstudio.ai/)
